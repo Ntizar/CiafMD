@@ -93,7 +93,7 @@ Al mismo tiempo que el tren implicado era estacionado en el andén 2, otro tren 
 
 ## CROQUIS DEL LUGAR DEL ACCIDENTE
 
-![Figura](figuras/IF-240309-140709-CIAF_ALGEMES%C3%8D__pag004-fig1.png)
+_Imagen omitida: página escaneada (su texto OCR está justo debajo; PDF original en la cabecera)._
 
 **CROQUIS DEL LUGAR DEL ACCIDENTE**
 
@@ -165,7 +165,7 @@ El paso inferior se ha abierto al público el 22 de mayo de 2009, por lo que, en
 
 Tipo de protección: clase F.
 
-![Figura](figuras/IF-240309-140709-CIAF_ALGEMES%C3%8D__pag006-fig1.png)
+_Imagen omitida: página escaneada (su texto OCR está justo debajo; PDF original en la cabecera)._
 
 *Desde el centro del paso a nivel, a 10 m. de la vía. Lado izquierdo*
 
@@ -284,7 +284,7 @@ Con fecha del 22 de mayo de 2009 se cierra este paso provisional y se abre al pa
 
 Paso a nivel tipo F donde ocurrió el accidente.
 
-![Figura](figuras/IF-240309-140709-CIAF_ALGEMES%C3%8D__pag009-fig1.png)
+_Imagen omitida: página escaneada (su texto OCR está justo debajo; PDF original en la cabecera)._
 
 *Paso a nivel provisional cerrado*
 
@@ -299,7 +299,7 @@ La eliminación del paso a nivel en la salida sur de la estación ha permitido m
 
 Paso inferior recientemente inaugurado (lado vía 2)
 
-![Figura](figuras/IF-240309-140709-CIAF_ALGEMES%C3%8D__pag010-fig1.png)
+_Imagen omitida: página escaneada (su texto OCR está justo debajo; PDF original en la cabecera)._
 
 <details>
 <summary>Texto de la figura (OCR)</summary>

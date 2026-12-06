@@ -82,7 +82,7 @@ El maquinista del tren HU171, al acercarse a la aguja 4, observa que no estaba b
 
 Croquis detallado del lugar del incidente:
 
-![Figura](figuras/IF-260609-260110-CIAF_HUMANES__pag004-fig1.png)
+_Imagen omitida: página escaneada (su texto OCR está justo debajo; PDF original en la cabecera)._
 
 **Croquis detallado del lugar del incidente**
 
@@ -95,7 +95,7 @@ Investigación del incidente nº 0032/2009 ocurrido el 26.06.2009
 
 Croquis general del lugar del incidente:
 
-![Figura](figuras/IF-260609-260110-CIAF_HUMANES__pag005-fig1.png)
+_Imagen omitida: página escaneada (su texto OCR está justo debajo; PDF original en la cabecera)._
 
 **Croquis general del lugar del incidente:**
 

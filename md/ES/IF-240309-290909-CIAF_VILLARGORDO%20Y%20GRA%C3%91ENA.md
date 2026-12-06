@@ -76,7 +76,7 @@ Como consecuencia del arrollamiento resultó cadáver el conductor y único ocup
 
 ## Croquis del lugar del accidente
 
-![Figura](figuras/IF-240309-290909-CIAF_VILLARGORDO%20Y%20GRA%C3%91ENA__pag004-fig1.png)
+_Imagen omitida: página escaneada (su texto OCR está justo debajo; PDF original en la cabecera)._
 
 **Investigación del accidente nº 0018/2009 ocurrido el 24.03.2009**
 
@@ -167,7 +167,7 @@ En la señalización del camino a la carretera se observa:
 
 Por la parte izquierda (sentido de la marcha del tren) existe una señal de stop (R-2). Según establece el artículo 149.5 del Reglamento General de Circulación (aprobado por Real Decreto 1428/2003, de 21 de noviembre), faltan tanto la señal P-8, que señala la existencia de un paso a nivel sin barreras, y la P-11, que señala la situación de un paso a nivel sin barreras. Asimismo, carece de una placa complementaria que indique la distancia hasta el paso a nivel, situada sobre el poste de la señal P-8, debido a la corta longitud del camino de acceso desde la carretera nacional 323-A al paso a nivel, tal y como está previsto en la Orden de 2 agosto de 2001 en materia de supresión y protección de pasos a nivel.
 
-![Figura](figuras/IF-240309-290909-CIAF_VILLARGORDO%20Y%20GRA%C3%91ENA__pag006-fig1.png)
+_Imagen omitida: página escaneada (su texto OCR está justo debajo; PDF original en la cabecera)._
 
 <details>
 <summary>Texto de la figura (OCR)</summary>

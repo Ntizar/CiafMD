@@ -74,7 +74,7 @@ COMISIÓN DE INVESTIGACIÓN DE ACCIDENTES FERROVIARIOS
 # Investigación del incidente nº 0003/2009 ocurrido el 20.01.2009
 ## Informe Final
 
-![Figura](figuras/IF-200109-190509-CIAF-LA%20FLORIDA__pag004-fig1.png)
+_Imagen omitida: página escaneada (su texto OCR está justo debajo; PDF original en la cabecera)._
 
 **LA FLORIDA**
 

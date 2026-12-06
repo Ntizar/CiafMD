@@ -78,7 +78,7 @@ Como consecuencia del impacto la víctima fallece en el acto.
 
 ## Croquis del lugar del accidente
 
-![Figura](figuras/IF-200109-2-190509-CIAF_TORDERA%20Y%20BLANES__pag004-fig1.png)
+_Imagen omitida: página escaneada (su texto OCR está justo debajo; PDF original en la cabecera)._
 
 **Croquis del lugar del accidente**
 
@@ -255,7 +255,7 @@ Al maquinista, el día del accidente, se le realiza la prueba de alcoholemia en 
 
 En el punto donde ocurre el accidente, existe una zona de huertos y se observan las trazas de un antiguo camino que cruzaba la vía a través de un paso a nivel que fue suprimido hace tiempo. Se puede ver parte de la antigua señalización de carretera. La vía está flanqueada por matorrales y plantas de poca altura. No obstante, en el punto por el que accedió la víctima, la vegetación se espesa y hay árboles de altura considerable que disminuyen la visibilidad.
 
-![Figura](figuras/IF-200109-2-190509-CIAF_TORDERA%20Y%20BLANES__pag008-fig1.png)
+_Imagen omitida: página escaneada (su texto OCR está justo debajo; PDF original en la cabecera)._
 
 **Lugar por donde la víctima accede a la vía. (Fuente: Adif)**
 
@@ -278,7 +278,7 @@ Lugar por donde la víctima accede a la vía. (Fuente: Adif)
 
 ## Informe Final
 
-![Figura](figuras/IF-200109-2-190509-CIAF_TORDERA%20Y%20BLANES__pag009-fig1.png)
+_Imagen omitida: página escaneada (su texto OCR está justo debajo; PDF original en la cabecera)._
 
 **Investigación del accidente nº 0004/2009 ocurrido el 20.01.2009 - Informe Final**
 

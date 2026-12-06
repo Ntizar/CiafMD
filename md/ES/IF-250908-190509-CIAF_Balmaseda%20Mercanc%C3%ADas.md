@@ -77,7 +77,7 @@ El Jefe de Circulación de la estación de Balmaseda es informado por el maquini
 
 Los tres ocupantes además del maquinista fueron trasladados a los hospitales de Basurto y Cruces resultando heridos leves dos de ellos.
 
-![Figura](figuras/IF-250908-190509-CIAF_Balmaseda%20Mercanc%C3%ADas__pag004-fig1.png)
+_Imagen omitida: página escaneada (su texto OCR está justo debajo; PDF original en la cabecera)._
 
 **BALMASEDA**
 
@@ -101,7 +101,7 @@ Fuente: Feve
 
 ## Informe Final
 
-![Figura](figuras/IF-250908-190509-CIAF_Balmaseda%20Mercanc%C3%ADas__pag005-fig1.png)
+_Imagen omitida: página escaneada (su texto OCR está justo debajo; PDF original en la cabecera)._
 
 <details>
 <summary>Texto de la figura (OCR)</summary>
